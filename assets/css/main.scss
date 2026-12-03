@@ -36,3 +36,10 @@
     "layout/archive",
     "layout/sidebar"
 ;
+
+/* Customize the name at the top of the website */
+.masthead__menu-item--lg a {
+  font-size: 30px !important;
+  font-weight: 700 !important;
+  color: #1769aa !important;
+}
