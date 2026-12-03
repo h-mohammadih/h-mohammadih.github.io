@@ -40,11 +40,3 @@ Future Research Directions
 My long-term goal is to establish an independent research program integrating computational mechanics, experimental characterization, and data-driven modeling to investigate tissue injury and its consequences for biomechanical function.
 
 While my current research emphasizes middle-ear biomechanics, I aim to extend these approaches to other mechanically sensitive biological tissues and structures, including the inner ear and other systems where nonlinear material behavior, complex loading conditions, and mechanical injury influence physiological function.
-
-
-
-**Test**
-
-In [a set of Jupyter notebooks](https://github.com/academicpages/academicpages.github.io/tree/master/markdown_generator
-)
-
