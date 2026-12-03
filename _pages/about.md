@@ -41,10 +41,6 @@ My long-term goal is to establish an independent research program integrating co
 
 While my current research emphasizes middle-ear biomechanics, I aim to extend these approaches to other mechanically sensitive biological tissues and structures, including the inner ear and other systems where nonlinear material behavior, complex loading conditions, and mechanical injury influence physiological function.
 
-Test
-----
-
-In [_config.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_config.yml), in [_data/navigation.yml](https://github.com/academicpages/academicpages.github.io/blob/master/_data/navigation.yml). 
 
 
 **Test**
