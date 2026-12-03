@@ -18,3 +18,8 @@ Completed Fundamentals of University Teaching professional development activitie
 - Collecting and using feedback on teaching
 - Building TA–instructor rapport and rapport with students
 - Microteaching sessions
+
+
+## Certificate
+
+![Fundamentals of University Teaching Certificate](/images/fundamentals-university-teaching.jpg)
