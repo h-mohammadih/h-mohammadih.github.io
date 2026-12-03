@@ -29,5 +29,3 @@ Finite-element analysis; implant biomechanics; mechanical stability assessment; 
 ## Related Research
 
 "A hybrid glenoid component fixation improves the tangential stability in total shoulder arthroplasty compared to a simple Cortiloc design" — manuscript prepared; publication pending industry approval.
-
-*Note: Images and unpublished results from this project should be posted only after appropriate collaborator and industry approval.*
